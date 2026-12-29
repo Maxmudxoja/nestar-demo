@@ -1,16 +1,18 @@
+import type { NextPage } from "next";
 import { useState } from "react";
+import withLayoutBasic from "../../libs/components/layouts/LayoutBasic";
 
-const Community = () => {
-  console.log("Community component-> Pages Router");
-  const [title, setTitle] = useState<string>("Hello");
+const Community: NextPage = () => {
+  console.log("COMMUNITY COMPONENT - PAGES ROUTER");
+  const [title, setTitle] = useState<string>("hello");
   return (
     <div>
       COMMUNITY{" "}
       <button onClick={() => alert("Hello MIT")} style={{ margin: "15px" }}>
-        PressME
+        PressMe
       </button>
     </div>
   );
 };
 
-export default Community;
+export default withLayoutBasic(Community);
