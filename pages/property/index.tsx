@@ -4,6 +4,7 @@ import { Box, Button, Pagination, Stack, Typography } from "@mui/material";
 import PropertyCard from "../../libs/components/property/PropertyCard";
 import withLayoutBasic from "../../libs/components/layout/LayoutBasic";
 import KeyboardArrowDownRoundedIcon from "@mui/icons-material/KeyboardArrowDownRounded";
+import Filter from "../../libs/components/property/Filter";
 
 const PropertyList: NextPage = () => {
   const [properties] = useState<number[]>([1, 2, 3, 4, 5, 6]);
@@ -18,6 +19,9 @@ const PropertyList: NextPage = () => {
           </div>
         </Box>
         <Stack className={"property-page"}>
+          <Stack className={"filter-config"}>
+            <Filter />
+          </Stack>
           <Stack className={"main-config"} mb={"76px"}>
             <Stack className={"list-config"}>
               {properties.map((property, index) => {
