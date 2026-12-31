@@ -1,6 +1,6 @@
 import { Box, Container, Stack } from "@mui/material";
 import type { NextPage } from "next";
-import withLayoutMain from "../libs/components/layouts/LayoutHome";
+import withLayoutMain from "../libs/components/layout/LayoutHome";
 
 const Home: NextPage = () => {
   return (

@@ -1,6 +1,6 @@
 import type { NextPage } from "next";
 import { useState } from "react";
-import withLayoutBasic from "../../libs/components/layouts/LayoutBasic";
+import withLayoutBasic from "../../libs/components/layout/LayoutBasic";
 
 const Community: NextPage = () => {
   console.log("COMMUNITY COMPONENT - PAGES ROUTER");
